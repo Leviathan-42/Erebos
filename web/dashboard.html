@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Erebos - Shadow Proxy</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="logo-container">
+                <div class="logo">
+                    <svg width="60" height="60" viewBox="0 0 60 60" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="30" cy="30" r="25" fill="none" stroke="#2e003e" stroke-width="2" opacity="0.6"/>
+                        <circle cx="30" cy="30" r="15" fill="none" stroke="#2e003e" stroke-width="1.5" opacity="0.4"/>
+                        <path d="M 20 30 L 30 20 L 40 30 L 30 40 Z" fill="none" stroke="#2e003e" stroke-width="2"/>
+                        <circle cx="30" cy="30" r="3" fill="#2e003e" opacity="0.8"/>
+                    </svg>
+                </div>
+                <div class="title">
+                    <h1>EREBOS</h1>
+                    <p class="tagline">In the shadows, every connection finds its path.</p>
+                </div>
+            </div>
+            <div class="status-indicator">
+                <span class="status-dot active"></span>
+                <span class="status-text">ACTIVE</span>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Proxy Request Section -->
+            <section class="card">
+                <h2 class="section-title">Proxy Request</h2>
+                <div class="request-form">
+                    <div class="input-group">
+                        <label for="target-url">Target URL</label>
+                        <input type="text" id="target-url" placeholder="https://example.com" autocomplete="off">
+                    </div>
+                    <div class="button-group">
+                        <button id="proxy-btn" class="btn btn-primary">
+                            <span>Forward Request</span>
+                            <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                                <path d="M8 1L15 8L8 15M15 8H1" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                            </svg>
+                        </button>
+                        <button id="clear-btn" class="btn btn-secondary">Clear</button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Response Section -->
+            <section class="card">
+                <h2 class="section-title">Response</h2>
+                <div class="response-container">
+                    <div id="response-status" class="response-status">
+                        <span class="status-label">Status:</span>
+                        <span class="status-value">Ready</span>
+                    </div>
+                    <div id="response-content" class="response-content">
+                        <pre id="response-body">Waiting for request...</pre>
+                    </div>
+                    <div class="response-actions">
+                        <button id="open-tab-btn" class="btn btn-primary" style="display: none;">
+                            <span>Open in New Tab</span>
+                            <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                                <path d="M14 2H10M14 6V10M14 2V6M14 2H10M6 14H2V2H10" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                            </svg>
+                        </button>
+                        <button id="copy-btn" class="btn btn-secondary">Copy Response</button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Statistics Section -->
+            <section class="card">
+                <h2 class="section-title">Shadow Statistics</h2>
+                <div class="stats-grid">
+                    <div class="stat-item">
+                        <div class="stat-value" id="total-requests">0</div>
+                        <div class="stat-label">Total Requests</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-value" id="successful-requests">0</div>
+                        <div class="stat-label">Successful</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-value" id="failed-requests">0</div>
+                        <div class="stat-label">Failed</div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Request History -->
+            <section class="card">
+                <h2 class="section-title">Request History</h2>
+                <div id="request-history" class="history-list">
+                    <div class="history-empty">No requests yet. Make your first proxy request above.</div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>Erebos v1.0.0 | Built with Python 3.9.0 | Zero Dependencies</p>
+            <p class="footer-subtitle">The unseen layer of the web</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+

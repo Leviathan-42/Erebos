@@ -1,0 +1,12 @@
+# Erebos - Zero External Dependencies
+# 
+# Erebos is designed to run with Python 3.9.0 standard library only.
+# No external packages are required.
+#
+# If you plan to extend Erebos with additional features, you can add
+# optional dependencies below (but they are not required for core functionality).
+
+# Example (commented out - not required):
+# flask==2.0.0  # Optional: For enhanced web interface
+# requests==2.26.0  # Optional: For advanced HTTP handling
+
